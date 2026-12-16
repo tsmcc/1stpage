@@ -1,10 +1,12 @@
 # 1stpage
 
-I made 1stpage because I was never quite satisfied with how browsers handle homepages and new tabs. I don’t like extra extensions, so I set out to build a minimalist start page that I could use across browsers and machines from a single HTML file. I’ve added enough options to make it as customizable as you want or as simple as you need.
+A simple, customizable browser start page contained in a single HTML file. Organize your bookmarks into sections, customize your layout and appearance, and take your settings with you across browsers and machines.
 
-That file carries the bookmarks, sections, and appearance settings. Open it directly in a desktop browser. There’s no account, installation, or server required. [Get the HTML file](https://github.com/tsmcc/1stpage/releases/download/v1.0.0/my1stPage.html).
+No account, installation, or server required for desktop use.
 
-This may solve a problem only I had, but if not, I hope you like it! :)
+**[Download 1stpage](https://github.com/tsmcc/1stpage/releases/latest/download/my1stPage.html)**
+
+If you're interested in the background of the project, I wrote about [why I built 1stpage](https://tsmccallum.com/posts/1stpage/).
 
 ## Organize your bookmarks
 
@@ -42,7 +44,7 @@ Keep every section visible in **List**, or give each section its own **Tab**. Ch
 
 ## Download, edit, and save
 
-1. Download [`my1stPage.html`](https://github.com/tsmcc/1stpage/releases/download/v1.0.0/my1stPage.html). Save it in a folder you’ll keep, then open the file in your browser. The sample bookmarks are there to try or replace.
+1. Download [`my1stPage.html`](https://github.com/tsmcc/1stpage/releases/latest/download/my1stPage.html). Save it in a folder you’ll keep, then open the file in your browser. The sample bookmarks are there to try or replace.
 2. Make your changes in **Edit**, then select **Done** to download the updated HTML.
 3. Replace the original file with the download. If your browser adds a suffix such as `(1)`, rename the download back to `my1stPage.html` when you replace the original.
 4. Choose **Reload file** or reload the original tab. **Saved file loaded** confirms the updated file is open.
@@ -61,6 +63,13 @@ These steps are for desktop browsers. Open your saved file and copy its full `fi
 | **Firefox** | Under **Settings → Home** (or **Home and startup**), choose a custom address for new windows and enter your address. [Firefox Help](https://support.mozilla.org/en-US/kb/how-to-set-the-home-page) | Use an add-on for a custom new-tab address. Firefox’s built-in choices include Firefox Home and a blank page. [Firefox Help](https://support.mozilla.org/en-US/kb/customize-items-on-firefox-new-tab-page) |
 | **Safari on Mac** | Under **Safari → Settings → General**, enter your address in **Homepage** or choose **Set to Current Page**. To open it in new windows, choose **Homepage** under **New windows open with**. | Set **New tabs open with** to **Homepage**. [Apple Support](https://support.apple.com/en-ie/guide/safari/ibrw1020/mac) |
 | **Vivaldi** | Under **Settings → General → Startup → Homepage**, set your address. To open it at launch, set **Startup with** to **Homepage**. [Vivaldi Help](https://help.vivaldi.com/desktop/appearance-customization/starting-vivaldi/) | In **Settings → Tabs → New Tab Page**, choose **Homepage** or **Specific Page**. [Vivaldi Help](https://help.vivaldi.com/desktop/bookmarks-speed-dial/speed-dials/) |
+
+I store 1stpage in different locations on my Windows and Linux machines. Brave synced the same homepage URL across both, so Linux tried to open the file at its Windows path. To make that URL work on Linux, I created a symbolic link pointing to the folder where I store 1stpage on Linux. The link survives reboots and works as soon as the folder is mounted. Replace `X` with your Windows drive letter, `windows-directory` with the folder name on that drive, and `/actual/linux/directory` with the folder’s full Linux path.
+
+```bash
+sudo mkdir -p '/X:'
+sudo ln -sT '/actual/linux/directory' '/X:/windows-directory'
+```
 
 ## Using 1stpage on mobile
 
